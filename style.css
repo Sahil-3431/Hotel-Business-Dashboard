@@ -1,0 +1,929 @@
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+    background:#111827;
+}
+section[data-testid="stSidebar"] *{
+    color:white;
+}
+
+/* Header */
+
+.main-title{
+    font-size:40px;
+    font-weight:bold;
+    color:#2563EB;
+}
+
+/* KPI Cards */
+
+.metric-box{
+    background:white;
+    padding:18px;
+    border-radius:15px;
+    box-shadow:0 2px 12px rgba(0,0,0,.12);
+}
+
+/* =========================================================
+   PREMIUM KPI / METRIC CARDS
+   ========================================================= */
+
+.custom-metric-card {
+    position: relative;
+    min-height: 145px;
+    padding: 22px 22px 18px 22px;
+    border-radius: 18px;
+    background: linear-gradient(
+        145deg,
+        #111827 0%,
+        #172554 55%,
+        #1e1b4b 100%
+    );
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.30),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+/* Decorative glow */
+
+.custom-metric-card::before {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    top: -55px;
+    right: -35px;
+    background: #3b82f6;
+    opacity: 0.12;
+    border-radius: 50%;
+    filter: blur(5px);
+}
+
+
+/* Bottom gradient line */
+
+.custom-metric-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #6366f1,
+        #8b5cf6
+    );
+}
+
+/* Hover */
+
+.custom-metric-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(96, 165, 250, 0.55);
+    box-shadow:
+        0 14px 35px rgba(37, 99, 235, 0.22),
+        0 0 20px rgba(99, 102, 241, 0.10);
+}
+
+/* =========================================================
+   TOP SECTION
+   ========================================================= */
+
+.metric-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+/* Icon */
+
+.metric-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #6366f1
+    );
+    font-size: 19px;
+    box-shadow:
+        0 5px 15px rgba(37, 99, 235, 0.30);
+}
+
+/* Title */
+
+.metric-title {
+    color: #cbd5e1;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* =========================================================
+   VALUE
+   ========================================================= */
+
+.metric-value {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+    .custom-metric-card {
+        min-height: 130px;
+        padding: 18px;
+    }
+    .metric-value {
+        font-size: 25px;
+    }
+    .metric-title {
+        font-size: 14px;
+    }
+}
+
+/* =========================================================
+   PREMIUM DASHBOARD HEADER
+   ========================================================= */
+
+.dashboard-header {
+    position: relative;
+    width: 100%;
+    min-height: 205px;
+    margin: 5px 0 30px 0;
+    padding: 35px 45px;
+    border-radius: 22px;
+    overflow: hidden;
+    background: linear-gradient(
+        120deg,
+        #1d4ed8 0%,
+        #2563eb 35%,
+        #4f46e5 70%,
+        #6d28d9 100%
+    );
+    border: 1px solid rgba(147, 197, 253, 0.25);
+    box-shadow:
+        0 15px 40px rgba(37, 99, 235, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+/* =========================================================
+   HEADER CONTENT
+   ========================================================= */
+
+.header-content {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    text-align: center;
+}
+
+/* =========================================================
+   HEADER ICON
+   ========================================================= */
+
+.header-icon {
+    width: 82px;
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    font-size: 48px;
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================================
+   HEADER TITLE
+   ========================================================= */
+
+.header-title {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: 0.3px;
+    text-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================================
+   HEADER SUBTITLE
+   ========================================================= */
+
+.header-subtitle {
+    margin-top: 12px;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+}
+
+/* =========================================================
+   DECORATIVE CIRCLES
+   ========================================================= */
+
+.header-decoration {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    background: rgba(255, 255, 255, 0.08);
+    filter: blur(1px);
+}
+.decoration-one {
+    width: 220px;
+    height: 220px;
+    top: -120px;
+    right: 50px;
+}
+.decoration-two {
+    width: 150px;
+    height: 150px;
+    bottom: -90px;
+    left: 25px;
+    background: rgba(255, 255, 255, 0.06);
+}
+.decoration-three {
+    width: 90px;
+    height: 90px;
+    top: 25px;
+    right: 280px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* =========================================================
+   HOVER EFFECT
+   ========================================================= */
+
+.dashboard-header {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+.dashboard-header:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 20px 45px rgba(37, 99, 235, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+    .dashboard-header {
+        min-height: 175px;
+        padding: 28px 20px;
+    }
+    .header-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 36px;
+        border-radius: 16px;
+    }
+    .header-title {
+        font-size: 30px;
+    }
+    .header-subtitle {
+        font-size: 16px;
+    }
+}
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .header-title {
+        font-size: 26px;
+    }
+    .header-subtitle {
+        font-size: 14px;
+    }
+}
+
+/* =========================================================
+   SIDEBAR BRANDING
+   ========================================================= */
+
+.sidebar-brand-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 750;
+    color: #f8fafc;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+}
+
+.sidebar-brand-subtitle {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #94a3b8;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   SIDEBAR IMAGE
+   ========================================================= */
+
+/* Streamlit sidebar image container */
+
+[data-testid="stSidebar"] [data-testid="stImage"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    margin: 0 auto 5px auto;
+    width: 180px;
+    min-height: 155px;
+    border-radius: 24px;
+    background: linear-gradient(
+        145deg,
+        rgba(37, 99, 235, 0.16),
+        rgba(79, 70, 229, 0.14),
+        rgba(109, 40, 217, 0.12)
+    );
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25),
+        0 0 25px rgba(59, 130, 246, 0.08);
+    transition: all 0.3s ease;
+}
+
+/* Image itself */
+
+[data-testid="stSidebar"] [data-testid="stImage"] img {
+    max-width: 140px;
+    border-radius: 18px;
+    filter:
+        drop-shadow(0 8px 12px rgba(0, 0, 0, 0.35));
+    transition: transform 0.3s ease;
+}
+
+/* Hover */
+
+[data-testid="stSidebar"] [data-testid="stImage"]:hover {
+    transform: translateY(-3px);
+    border-color: rgba(96, 165, 250, 0.55);
+    box-shadow:
+        0 14px 35px rgba(37, 99, 235, 0.20),
+        0 0 25px rgba(99, 102, 241, 0.12);
+}
+
+[data-testid="stSidebar"] [data-testid="stImage"]:hover img {
+    transform: scale(1.04);
+}
+
+/* =========================================================
+   SIDEBAR DIVIDER
+   ========================================================= */
+
+[data-testid="stSidebar"] hr {
+    border: none;
+    height: 1px;
+    margin: 18px 5px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(96, 165, 250, 0.45),
+        rgba(139, 92, 246, 0.45),
+        transparent
+    );
+}
+
+/* =========================================================
+   SIDEBAR SECTION HEADINGS
+   ========================================================= */
+
+[data-testid="stSidebar"] h3 {
+    color: #e2e8f0 !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.4px;
+}
+
+/* =========================================================
+   PREMIUM PAGE SECTION DIVIDER
+   ========================================================= */
+
+.section-divider {
+    width: 100%;
+    height: 1px;
+    margin: 24px 0 28px 0;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(96, 165, 250, 0.25) 10%,
+        rgba(96, 165, 250, 0.75) 35%,
+        rgba(139, 92, 246, 0.75) 65%,
+        rgba(139, 92, 246, 0.25) 90%,
+        transparent 100%
+    );
+    box-shadow:
+        0 0 8px rgba(59, 130, 246, 0.15);
+}
+
+/* =========================================================
+   DEVELOPED BY - PREMIUM CARD
+   ========================================================= */
+
+.developer-card {
+    position: relative;
+    width: 100%;
+    margin: 10px auto 20px auto;
+    padding: 28px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    border-radius: 20px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(30, 64, 175, 0.20),
+            rgba(79, 70, 229, 0.18),
+            rgba(109, 40, 217, 0.15)
+        );
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* =========================================================
+   HOVER EFFECT
+   ========================================================= */
+
+.developer-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(96, 165, 250, 0.50);
+    box-shadow:
+        0 18px 45px rgba(37, 99, 235, 0.20),
+        0 0 25px rgba(99, 102, 241, 0.10);
+}
+
+/* =========================================================
+   DEVELOPER ICON
+   ========================================================= */
+
+.developer-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    font-size: 38px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(59, 130, 246, 0.30),
+            rgba(139, 92, 246, 0.30)
+        );
+    border: 1px solid rgba(147, 197, 253, 0.30);
+    box-shadow:
+        0 8px 25px rgba(37, 99, 235, 0.20);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease;
+}
+
+.developer-card:hover .developer-icon {
+    transform: rotate(-3deg) scale(1.05);
+}
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.developer-content {
+    text-align: left;
+}
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.developer-label {
+    color: #60A5FA;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+/* =========================================================
+   NAME
+   ========================================================= */
+
+.developer-name {
+    font-size: 28px;
+    font-weight: 800;
+    color: #F8FAFC;
+    line-height: 1.2;
+    letter-spacing: 0.3px;
+}
+
+/* =========================================================
+   ROLE
+   ========================================================= */
+
+.developer-role {
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #94A3B8;
+}
+
+/* =========================================================
+   TECHNOLOGY TAGS
+   ========================================================= */
+
+.developer-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.developer-tech span {
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #CBD5E1;
+    background: rgba(15, 23, 42, 0.45);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    transition: all 0.25s ease;
+}
+
+.developer-tech span:hover {
+    color: #FFFFFF;
+    border-color: rgba(96, 165, 250, 0.45);
+    background: rgba(37, 99, 235, 0.18);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   COPYRIGHT
+   ========================================================= */
+
+.copyright-text {
+    text-align: center;
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.copyright-text b {
+    color: #94A3B8;
+    font-weight: 600;
+}
+
+.copyright-text span {
+    color: #475569;
+    font-size: 11px;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+    .developer-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+    }
+    .developer-content {
+        text-align: center;
+    }
+    .developer-tech {
+        justify-content: center;
+    }
+    .developer-name {
+        font-size: 24px;
+    }
+}
+
+/* =========================================================
+   EXECUTIVE SUMMARY
+   ========================================================= */
+
+.executive-summary {
+    width: 100%;
+    margin: 15px 0 25px 0;
+    padding: 25px 28px;
+    border-radius: 20px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(16, 185, 129, 0.12),
+            rgba(59, 130, 246, 0.10),
+            rgba(139, 92, 246, 0.10)
+        );
+    border: 1px solid rgba(52, 211, 153, 0.25);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.executive-title {
+    color: #34D399;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+
+.executive-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 12px;
+    margin: 7px 0;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.35);
+    border: 1px solid rgba(148, 163, 184, 0.08);
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.5;
+    transition: all 0.25s ease;
+}
+
+
+.executive-item:hover {
+    transform: translateX(4px);
+    background: rgba(52, 211, 153, 0.08);
+    border-color: rgba(52, 211, 153, 0.20);
+}
+
+
+.executive-icon {
+    font-size: 16px;
+    min-width: 22px;
+}
+
+
+/* =========================================================
+   BUSINESS INSIGHTS
+   ========================================================= */
+
+.business-insights {
+    width: 100%;
+    margin: 15px 0 25px 0;
+    padding: 25px 28px;
+    border-radius: 20px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(139, 92, 246, 0.12),
+            rgba(59, 130, 246, 0.10),
+            rgba(30, 41, 59, 0.30)
+        );
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+
+.business-title {
+    color: #A78BFA;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+
+.insight-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 11px 13px;
+    margin: 8px 0;
+    border-radius: 11px;
+    background: rgba(15, 23, 42, 0.40);
+    border: 1px solid rgba(148, 163, 184, 0.08);
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.5;
+    transition: all 0.25s ease;
+}
+
+
+.insight-item:hover {
+    transform: translateX(4px);
+    background: rgba(139, 92, 246, 0.08);
+    border-color: rgba(167, 139, 250, 0.25);
+}
+
+.insight-icon {
+    font-size: 17px;
+    min-width: 24px;
+}
+
+/* =========================================================
+   REVENUE FORECAST CARD
+   ========================================================= */
+
+.forecast-card {
+    width: 100%;
+    margin: 18px 0 25px 0;
+    padding: 24px 28px;
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(59, 130, 246, 0.12),
+            rgba(139, 92, 246, 0.12),
+            rgba(15, 23, 42, 0.35)
+        );
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    transition: all 0.3s ease;
+}
+.forecast-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(139, 92, 246, 0.45);
+    box-shadow:
+        0 15px 35px rgba(59, 130, 246, 0.15),
+        0 0 20px rgba(139, 92, 246, 0.08);
+}
+.forecast-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #A78BFA;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+.forecast-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(139, 92, 246, 0.15);
+    border: 1px solid rgba(167, 139, 250, 0.20);
+    font-size: 20px;
+}
+.forecast-message {
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.7;
+    padding-left: 46px;
+}
+.forecast-badge {
+    display: inline-block;
+    margin-top: 14px;
+    margin-left: 46px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(96, 165, 250, 0.20);
+    color: #60A5FA;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* =========================================================
+   DATASET INFORMATION - PURPLE BLUE THEME
+   ========================================================= */
+
+.dataset-info-heading {
+    margin-top: 10px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #4f46e5,
+        #7c3aed
+    );
+    color: #ffffff !important;
+    font-size: 18px;
+    font-weight: 750;
+    letter-spacing: 0.2px;
+    box-shadow:
+        0 5px 18px rgba(79, 70, 229, 0.25);
+}
+
+/* Description */
+
+.dataset-info-description {
+    margin: 10px 0 15px 2px;
+    color: #64748b !important;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   CODE BLOCK
+   ========================================================= */
+
+.stCodeBlock {
+    border-radius: 14px !important;
+    border: 1px solid #6366f1 !important;
+    box-shadow:
+        0 5px 20px rgba(79, 70, 229, 0.12);
+    overflow: hidden !important;
+}
+
+/* Code block text */
+
+.stCodeBlock pre {
+    background: linear-gradient(
+        135deg,
+        #f5f3ff,
+        #eff6ff
+    ) !important;
+    color: #1e3a8a !important;
+    border-radius: 14px !important;
+    font-family:
+        "Consolas",
+        "Courier New",
+        monospace !important;
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+    padding: 20px !important;
+}
+
+/* Code text */
+
+.stCodeBlock code {
+    color: #3730a3 !important;
+    font-family:
+        "Consolas",
+        "Courier New",
+        monospace !important;
+}
+
+/* =========================================================
+   DARK MODE
+   ========================================================= */
+
+.dark-mode .dataset-info-description {
+    color: #cbd5e1 !important;
+}
+
+.dark-mode .stCodeBlock {
+    border: 1px solid #6366f1 !important;
+    box-shadow:
+        0 6px 22px rgba(79, 70, 229, 0.22);
+}
+
+.dark-mode .stCodeBlock pre {
+    background: linear-gradient(
+        135deg,
+        #111827,
+        #172554
+    ) !important;
+    color: #bfdbfe !important;
+}
+.dark-mode .stCodeBlock code {
+    color: #c4b5fd !important;
+}

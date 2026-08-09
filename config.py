@@ -1,0 +1,6 @@
+APP_TITLE = "🏨 Hotel Business Dashboard"
+APP_ICON = "🏨"
+LAYOUT = "wide"
+SIDEBAR = "expanded"
+PRIMARY_COLOR = "#2563EB"
+SECONDARY_COLOR = "#0F172A"
